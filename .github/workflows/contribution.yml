@@ -28,6 +28,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "No changes"
           else
-            git commit -m "chore: refresh contribution calendar (time/weather)"
+            git commit -m "chore: refresh contribution calendar"
             git push
           fi

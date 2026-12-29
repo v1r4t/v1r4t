@@ -101,7 +101,7 @@ def build():
     p.append(f'<text x="84" y="106" font-family="Arial Black, Verdana, sans-serif" font-weight="900" font-size="30" letter-spacing="1" fill="url(#chrome)" stroke="#6D5BD0" stroke-width="0.6">{total} contributions in the last year</text>')
     sub = f"Bengaluru · {now.strftime('%a %d %b · %H:%M IST')}"
     p.append(f'<text x="84" y="134" font-family="monospace" font-size="17" fill="#6D5BD0">{sub}</text>')
-    # segment sticker chip (time of day only; no weather)
+    # segment sticker chip (time of day only)
     p.append(rect(922, 76, 196, 38, "url(#chrome)", rx=19))
     p.append(f'<circle cx="946" cy="95" r="7" fill="#FF6BD5"/>')
     p.append(f'<text x="1066" y="101" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="17" letter-spacing="2" fill="#4A3A8A">{seg.upper()}</text>')
