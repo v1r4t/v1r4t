@@ -16,7 +16,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.x"
-      - name: Regenerate contribution calendar (Bengaluru time + weather)
+      - name: Regenerate contribution calendar (Bengaluru time)
         run: python scripts/generate_contribution.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
