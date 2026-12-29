@@ -1,5 +1,7 @@
 <img src="assets/banner.svg" width="100%" alt="Pixel-art sunset highway scene with a bohemian-patterned lorry under a pixel sun and a sign reading v1r4t">
 
+<img src="assets/truck-reveal.gif" width="100%" alt="Pixel truck driving along a road, revealing the text: I build loud ideas into clear systems. मेहनत — Bengaluru, Karnataka, India.">
+
 <h2 align="center">Know About Me</h2>
 
 <img align="left" width="140" src="assets/sticker-camera.svg" alt="Pixel-art camera illustration">
@@ -40,14 +42,4 @@ I'm a Computer Science undergrad at Amrita Vishwa Vidyapeetham, Bengaluru, and V
   <a href="https://dhruva-portfolio.dhruvav0308.workers.dev"><img src="https://img.shields.io/badge/Portfolio-C96F4A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
 </p>
 
-> Still figuring things out, one project, one bug, and one crazy idea at a time.
 
-> I build loud ideas into clear systems. मेहनत — Bengaluru, Karnataka, India.
-
-<img src="assets/divider.svg" width="100%" alt="">
-
-<h2 align="center">Contribution</h2>
-
-<img src="assets/contribution.svg" width="100%" alt="Y2K-style GitHub contribution calendar with holographic gradient, chrome title and glossy cells">
-
-<p align="center"><sub>Y2K contribution calendar · sticker shows Bengaluru time of day · refreshed every 6 hours by GitHub Actions</sub></p>
