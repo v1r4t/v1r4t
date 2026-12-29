@@ -1,6 +1,6 @@
 <img src="assets/banner.svg" width="100%" alt="Pixel-art sunset highway scene with a bohemian-patterned lorry under a pixel sun and a sign reading v1r4t">
 
-<img src="assets/truck-reveal.gif" width="100%" alt="Animated pixel truck revealing the text: I build loud ideas into clear systems. मेहनत">
+<img src="assets/truck-reveal-v2.gif" width="100%" alt="Animated pixel truck revealing the text: I build loud ideas into clear systems. मेहनत">
 
 <h2 align="center">Know About Me</h2>
 
