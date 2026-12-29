@@ -48,6 +48,6 @@ I'm a Computer Science undergrad at Amrita Vishwa Vidyapeetham, Bengaluru, and V
 
 <h2 align="center">Contribution</h2>
 
-<img src="assets/contribution.svg" width="100%" alt="Bar chart of contributions per week over the last 52 weeks, total 473">
+<img src="assets/contribution.svg" width="100%" alt="GitHub-style contribution calendar over a pixel scene that follows Bengaluru time of day and weather">
 
-<p align="center"><sub>473 contributions in the last 52 weeks · generated from the GitHub API</sub></p>
+<p align="center"><sub>Background follows Bengaluru time of day &amp; weather · refreshed every 6 hours by GitHub Actions</sub></p>
