@@ -1,86 +1,53 @@
-# Keyterm Health Report — v1r4t
+<img src="assets/banner.svg" width="100%" alt="Pixel-art sunset highway scene with a bohemian-patterned lorry under a pixel sun and a sign reading v1r4t">
 
-Speaker: **Dhruva Vura** · builds agentic AI, speech/eval systems, and full-stack products.
-This profile is scored like the speech evaluations I build — plain version first: who I am, what I've shipped, and how to reach me.
+<h2 align="center">Know About Me</h2>
 
-## Speaker dossier
+<img align="left" width="140" src="assets/sticker-camera.svg" alt="Pixel-art camera illustration">
 
-| Field | Detail |
-|---|---|
-| Name | Dhruva Vura (`v1r4t`) |
-| Base | Bengaluru, Karnataka, India |
-| Education | B.Tech Computer Science, Amrita Vishwa Vidyapeetham |
-| Role | Vice President, National Student Data Corps — Amrita Bengaluru (NSDC AVV-B) |
-| Focus | Agentic AI · evaluation harnesses · speech & language tech · full-stack products |
-| Status | Looking for opportunities — internships and early-career AI roles |
-| Activity | 471 contributions in the last year · 21 owned repos (checked Dec 2026) |
+**Hey there, I'm Dhruva.**
 
-## Glossary — stack, mapped to proof
+I'm a Computer Science undergrad at Amrita Vishwa Vidyapeetham, Bengaluru, and Vice President of NSDC's Amrita chapter. I build loud ideas into clear systems — मेहनत included — mostly agentic AI, speech/eval tooling, and full-stack products people actually use. I also write up experiments in audio identity, sub-millisecond canvas rendering, and photography, and I ship them on my [portfolio](https://dhruva-portfolio.dhruvav0308.workers.dev).
 
-- **Languages:** Python (LexiForge, JARVIS backend) · TypeScript (VOYAQ, nsdcaseb, Portfolio) · JavaScript · Java · PLpgSQL (Supabase schema)
-- **Frontend:** React 19 · Next.js 16 · Vite · Tailwind CSS · GSAP + Lenis · WebGL2/canvas
-- **Backend & data:** FastAPI · Supabase (Postgres, Auth, Realtime, Storage, RLS) · Cloudflare Workers + D1 · Upstash Redis
-- **AI & speech:** Gemini · agentic decision loops · ASR keyterm evaluation · Deepgram / Sarvam / Laya voice layers
-- **Testing:** Vitest · Playwright · pytest
+**Focus:** agentic AI · evaluation harnesses · speech & language tech — and I'm **open to internships and early-career AI roles.**
 
-## Endpoint A — critical terms selected (pinned work)
+<sub>Tools I reach for: Python · TypeScript · React/Next.js · FastAPI · Supabase/Postgres · Cloudflare Workers + D1 · pytest/Vitest/Playwright</sub>
 
-Glossary: 21 repos. Slots available: 200. Critical terms selected: the 4 pinned below.
+<br clear="both">
 
-### 001 · [VOYAQ](https://github.com/v1r4t/VOYAQ) — group trip planning without the group-chat chaos
+<img src="assets/divider.svg" width="100%" alt="">
 
-A collaborative trip planner for Indian students: squads vote on destinations, share budgets as anonymous ranges (the median becomes the per-person target), and lock dates — then AI generates the itinerary.
+<h2>Top Projects <sub>(consensus, communities, and measuring speech)</sub></h2>
 
-- **How it works:** invite-code squad rooms, destination voting/locking, date coordination, custom polls, a 9-tab destination hub, and an offline-ready PWA toolkit (packing lists, budget calculator, 15 currencies + INR)
-- **Stack:** Next.js · React 19 · TypeScript · Tailwind · Supabase (Postgres/Auth/Realtime) · Gemini · Upstash Redis · service worker
-- **Proof:** 175 tests passing · 26 states covered · [live](https://voyaq.vercel.app)
+<img align="right" width="110" src="assets/sticker-sun.svg" alt="Pixel-art sun illustration">
 
-### 002 · [JARVIS](https://github.com/v1r4t/JARVIS) — AI-assisted recruitment platform
+- [![VOYAQ](https://img.shields.io/badge/VOYAQ-C96F4A?style=flat-square&logo=github&logoColor=white)](https://github.com/v1r4t/VOYAQ) Group trip planning without WhatsApp chaos — destination votes, anonymous budget medians, AI itineraries. *175 tests passing.* [Live ↗](https://voyaq.vercel.app)
+- [![NSDCASEB](https://img.shields.io/badge/NSDCASEB-2A9D8F?style=flat-square&logo=github&logoColor=white)](https://github.com/v1r4t/nsdcaseb) The NSDC Amrita chapter site as a retro desktop in the browser — events, registrations, and admin updates with no redeploys. [Live ↗](https://nsdcaseb.xyz)
+- [![LEXIFORGE](https://img.shields.io/badge/LEXIFORGE-7D8471?style=flat-square&logo=github&logoColor=white)](https://github.com/v1r4t/LexiForge) Same-audio A/B harness scoring whether 200 keyterms help or hurt Hinglish banking ASR. Evidence: synthetic pilot.
+- [![PORTFOLIO](https://img.shields.io/badge/PORTFOLIO-B5838D?style=flat-square&logo=github&logoColor=white)](https://github.com/v1r4t/Portfolio) A truck-art portfolio with a WebGL paint engine, a synthesized horn, and MDX case studies — hosted on Cloudflare Workers. [Live ↗](https://dhruva-portfolio.dhruvav0308.workers.dev)
 
-Full-stack platform for screening candidates: resume upload and AI summarisation, role-aware interview flow with browser recording, transcript autosave, and strict three-part scoring (resume / interview / behaviour) with retry handling.
+<br clear="both">
 
-- **How it works:** Supabase auth with candidate/admin routing; FastAPI verifies tokens and persists uploads; admin review with search, stage updates, bulk actions, and an audit log
-- **Stack:** React + Vite · FastAPI · Supabase (schema + RLS, Storage) · pytest coverage
-- **Proof:** working candidate and admin flows end-to-end · [repo](https://github.com/v1r4t/JARVIS) · [live](https://jarvis-eight-black.vercel.app)
+<sub>Also in the glossary: <a href="https://www.linkedin.com/posts/dhruva-vura_hackathon-jadal-ai-activity-7513102678994976768-IHHA">Jadal</a> — voice-first, physics-informed canal allocation. 3rd place, NIMBUS 2026.</sub>
 
-### 003 · [nsdcaseb](https://github.com/v1r4t/nsdcaseb) — NSDC Amrita Bengaluru, as a desktop in the browser
+<img src="assets/divider.svg" width="100%" alt="">
 
-The live chapter site for the National Student Data Corps at Amrita Bengaluru, modelled as a retro desktop: Events, Projects, Team, Achievements, Archive, and Recruit open as windows/apps.
+<h2 align="center">Connect</h2>
 
-- **How it works:** per-event registration windows with capacity tracking; content served from same-origin APIs and maintained via an admin console — no redeploy to publish a new event
-- **Stack:** TypeScript SPA (Vite) · Cloudflare Worker + D1
-- **Proof:** live chapter home at [nsdcaseb.xyz](https://nsdcaseb.xyz) · BUG TO BREACH drew 190 students · I serve as chapter Vice President
+<p align="center">
+  <a href="https://github.com/v1r4t"><img src="https://img.shields.io/badge/GitHub-2B2118?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://www.linkedin.com/in/dhruva-vura/"><img src="https://img.shields.io/badge/LinkedIn-2A9D8F?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:dhruvav0308@gmail.com"><img src="https://img.shields.io/badge/Gmail-B5838D?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
+  <a href="https://dhruva-portfolio.dhruvav0308.workers.dev"><img src="https://img.shields.io/badge/Portfolio-C96F4A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+</p>
 
-### 004 · [LexiForge](https://github.com/v1r4t/LexiForge) — keyterm-risk harness for Gnani Prisma v3.0
+> Still figuring things out, one project, one bug, and one crazy idea at a time.
 
-Hinglish banking calls allow 200 keyterms per request, but enterprise glossaries hold thousands. LexiForge measures whether a candidate keyterm list actually helps: it runs controlled arms on the **same audio**, then scores term recall, insertions, WER, and paired deltas into a Keyterm Health Report with an A/B verdict.
+> I build loud ideas into clear systems. मेहनत — Bengaluru, Karnataka, India.
 
-- **Endpoints:** A — critical terms (brand/product/must-have) must improve; B — all real terms must stay within the harm margin
-- **Stack:** Python (primary) · ASR evaluation · paired control arms (baseline / selected / mismatched / hard-negative / oracle)
-- **Scope, honestly:** Hinglish banking speech only; current evidence is a synthetic TTS pilot, not customer recordings
+<img src="assets/divider.svg" width="100%" alt="">
 
-### In the glossary, not selected — Jadal
+<h2 align="center">Contribution</h2>
 
-Agentic, physics-informed canal water allocation for warabandi irrigation: current water, crop, and canal constraints go in; a fairer allocation plan comes out, explained through a multilingual voice layer (Deepgram, Sarvam, Laya). Built overnight with a 4-person team — **3rd place, NIMBUS 2026**. [Case study](https://www.linkedin.com/posts/dhruva-vura_hackathon-jadal-ai-activity-7513102678994976768-IHHA)
+<img src="assets/contribution.svg" width="100%" alt="Bar chart of contributions per week over the last 52 weeks, total 473">
 
-## Arms — why this page looks like an eval report
-
-| Arm | What it is | Result |
-|---|---|---|
-| `baseline` | No profile README | Visitor learns nothing |
-| `selected-200` | This page — dossier, selected work, proof, contact | **PASS** |
-| `mismatched-200` | Generic "passionate developer" template, 200 buzzwords | Off-domain terms inserted; no evidence |
-| `hard-negative-200` | Stats widgets only — looks technical | Close to real proof, actually empty |
-| `oracle-200` | [Portfolio](https://dhruva-portfolio.dhruvav0308.workers.dev) — every expected term present | Upper bound; too long to skim |
-| `static-head-200` | Same 3-line bio pasted everywhere | Stale in every context |
-
-## Endpoint B — all real terms
-
-Skim-ability: dossier and project links are above the fold; the joke is below the evidence. No widgets were harmed.
-
-## Verdict
-
-**SHIP `selected-200`** — A (critical terms: projects, proof, contact) improves; B (skim-ability) holds.
-Evidence above is live links and repo READMEs, not claims.
-
-[Portfolio](https://dhruva-portfolio.dhruvav0308.workers.dev) · [LinkedIn](https://www.linkedin.com/in/dhruva-vura/) · [Instagram](https://www.instagram.com/dhruvvv.duh) · dhruvav0308@gmail.com
+<p align="center"><sub>473 contributions in the last 52 weeks · generated from the GitHub API</sub></p>
