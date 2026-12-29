@@ -48,6 +48,6 @@ I'm a Computer Science undergrad at Amrita Vishwa Vidyapeetham, Bengaluru, and V
 
 <h2 align="center">Contribution</h2>
 
-<img src="assets/contribution.svg" width="100%" alt="GitHub-style contribution calendar over a pixel scene that follows Bengaluru time of day and weather">
+<img src="assets/contribution.svg" width="100%" alt="Y2K-style GitHub contribution calendar with holographic gradient, chrome title and glossy cells">
 
-<p align="center"><sub>Background follows Bengaluru time of day &amp; weather · refreshed every 6 hours by GitHub Actions</sub></p>
+<p align="center"><sub>Y2K contribution calendar · sticker shows Bengaluru time of day · refreshed every 6 hours by GitHub Actions</sub></p>
